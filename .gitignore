@@ -1,0 +1,34 @@
+# Xcode and Swift
+/build/
+/DerivedData/
+.swiftpm/
+.build/
+xcuserdata/
+*.xcuserstate
+*.xcresult/
+*.xcarchive/
+*.dSYM/
+
+# Local editors and tooling
+.DS_Store
+.idea/
+.vscode/
+.venv/
+__pycache__/
+*.log
+
+# Signing material and local configuration
+.env
+.env.*
+*.p12
+*.p8
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# Distribution files belong on GitHub Releases
+/dist/
+*.dmg
+*.zip

@@ -1,0 +1,16 @@
+PRODUCT_BUNDLE_IDENTIFIER = in.vikaskumar.veyl
+PRODUCT_NAME = Veyl
+MACOSX_DEPLOYMENT_TARGET = 13.0
+SWIFT_VERSION = 5.0
+ENABLE_HARDENED_RUNTIME = YES
+GENERATE_INFOPLIST_FILE = YES
+INFOPLIST_KEY_LSUIElement = YES
+INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.utilities
+ASSETCATALOG_COMPILER_APPICON_NAME = VeylMark
+INFOPLIST_KEY_NSHumanReadableCopyright = © 2026 Vikas Kumar
+CURRENT_PROJECT_VERSION = 5
+MARKETING_VERSION = 1.4.0
+ALWAYS_SEARCH_USER_PATHS = NO
+INFOPLIST_FILE = Metadata.plist
+// Keep local checkout and build paths out of distributed Swift binaries.
+OTHER_SWIFT_FLAGS = $(inherited) -file-prefix-map "$(SRCROOT)=." -debug-prefix-map "$(SRCROOT)=." -debug-prefix-map "$(PROJECT_TEMP_DIR)=./build"
